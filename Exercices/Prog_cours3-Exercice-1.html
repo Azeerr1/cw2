@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+	<meta charset="utf-8">
+	<title>Cours 1 - Exercice 2</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Site multi pages">
+
+	<link rel="stylesheet" href="../css/normalize.css">
+	<link rel="stylesheet" href="../css/styles.css">
+	<link rel="icon" href="../img/favicon.ico">
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/vs2015.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+</head>
+
+<body>
+	<header>
+		<div class="container">
+			<li><a href="../index.html"><h1>Classeur Web</h1></a>
+			<nav>
+				<ul>
+					<li><a href="../mathematiques.html">Mathématiques</a></li>
+					<li><a href="../millieu-informatique.html">Millieu informatique</a></li>
+					<li><a href="../interface-web.html">Interface Web</a></li>
+					<li><a href="../introduction-à-la-programmation.html" class="actuel">Introduction à la Programmation</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container">
+		<nav>
+			<ul>
+				<li><a class="navigation" href="../index.html"><em>Accueil</em> ></a></li>
+				<li><a class="navigation" href="../introduction-à-la-programmation.html"><em>Introduction à la Programmation</em> ></a></li>
+				<li><a class="navigation" href="Exercices.html"><em>Exercices</em> ></a></li>
+				<li><a class="navigation" href="#"><em>Cours 2 - Exercice 3</em></a></li>
+			</ul>
+		</nav>
+		<h2>Introduction à la Programmation</h2>
+		<p class="mainText">Écrire un algorithme qui calcule la note finale obtenue par un étudiant dans notre cours </p>
+			<pre><code class="language-cs">
+				// Exercice 2
+
+				using System.ComponentModel.Design;
+
+
+				Console.Write("Note du Tp 1 : ");
+				double tp1 = Convert.ToDouble(Console.ReadLine());
+				Console.Write("Note du Tp 2 : ");
+				double tp2 = Convert.ToDouble(Console.ReadLine());
+				Console.Write("Note du Tp 3 : ");
+				double tp3 = Convert.ToDouble(Console.ReadLine());
+				Console.Write("Note du Tp 4 : ");
+				double tp4 = Convert.ToDouble(Console.ReadLine());
+
+				Console.Write("Note du 1er Examen : ");
+				double exam1 = Convert.ToDouble(Console.ReadLine());
+				Console.Write("Note du 2eme Examen : ");
+				double exam2 = Convert.ToDouble(Console.ReadLine());
+				Console.Write("Note du 3eme Examen : ");
+				double exam3 = Convert.ToDouble(Console.ReadLine());
+
+				double moyenneTp = (tp1 + tp2 + tp3 + tp4) / 4;
+				double totalTp = (tp1 * 0.05) + (tp2 * 0.10) + (tp3 * 0.15) + (tp4 * 0.15);
+
+				double moyenneExam = (exam1 + exam2 + exam3) / 3;
+				double totalExam = (exam1 * 0.15) + (exam2 * 0.20) + (exam3 * 0.20);
+
+				double noteFinale = totalTp + totalExam;
+
+				Console.WriteLine("Note Finale : " + noteFinale);
+
+				int seuil = 12;
+				if (noteFinale > seuil)
+				{
+					Console.WriteLine("Accepté");
+				} else
+				{
+					Console.WriteLine("Refusé");
+				}
+			</code></pre>					
+	</main>
+
+	<footer>
+		<div class="container">
+			Projet classeur web par Florian
+		</div>
+	</footer>
+
+</body>
+
+</html>

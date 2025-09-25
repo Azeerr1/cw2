@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+	<meta charset="utf-8">
+	<title>Cours 1 - Exercice 2</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Site multi pages">
+
+	<link rel="stylesheet" href="../css/normalize.css">
+	<link rel="stylesheet" href="../css/styles.css">
+	<link rel="icon" href="../img/favicon.ico">
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/vs2015.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+</head>
+
+<body>
+	<header>
+		<div class="container">
+			<li><a href="../index.html"><h1>Classeur Web</h1></a>
+			<nav>
+				<ul>
+					<li><a href="../mathematiques.html">Mathématiques</a></li>
+					<li><a href="../millieu-informatique.html">Millieu informatique</a></li>
+					<li><a href="../interface-web.html">Interface Web</a></li>
+					<li><a href="../introduction-à-la-programmation.html" class="actuel">Introduction à la Programmation</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container">
+		<nav>
+			<ul>
+				<li><a class="navigation" href="../index.html"><em>Accueil</em> ></a></li>
+				<li><a class="navigation" href="../introduction-à-la-programmation.html"><em>Introduction à la Programmation</em> ></a></li>
+				<li><a class="navigation" href="Exercices.html"><em>Exercices</em> ></a></li>
+				<li><a class="navigation" href="#"><em>Cours 2 - Exercice 2</em></a></li>
+			</ul>
+		</nav>
+		<h2>Introduction à la Programmation</h2>
+		<p class="mainText">Écrire un algorithme qui calcule la note finale obtenue par un étudiant dans notre cours </p>
+			<pre><code class="language-cs">
+				// Exercice 2
+				// Entrées
+
+				using System;
+
+				Console.Write("Nom du joueur : ");
+				string nomJoueur = Console.ReadLine();
+
+				Console.Write("Nom du jeu 1 : ");
+				string nomJeu1 = Console.ReadLine();
+				Console.Write("Score obtenu : ");
+				int scoreJeu1 = Convert.ToInt32(Console.ReadLine());
+				Console.Write("Nom du jeu 2 : ");
+				string nomJeu2 = Console.ReadLine();
+				Console.Write("Score obtenu : ");
+				int scoreJeu2 = Convert.ToInt32(Console.ReadLine());
+				Console.Write("Nom du jeu 3 : ");
+				string nomJeu3 = Console.ReadLine();
+				Console.Write("Score obtenu : ");
+				int scoreJeu3 = Convert.ToInt32(Console.ReadLine());
+
+				// Traitement
+
+				double moyenne = (scoreJeu1 + scoreJeu2 + scoreJeu3) / 3;
+
+				// Sorties
+
+				Console.WriteLine("Bonjour " + nomJoueur + " !");
+				Console.WriteLine("Voici les résultats obtenus aux 3 jeux : ");
+				Console.WriteLine(nomJeu1 + " : " + scoreJeu1);
+				Console.WriteLine(nomJeu2 + " : " + scoreJeu2);
+				Console.WriteLine(nomJeu3 + " : " + scoreJeu3);
+				Console.WriteLine("Moyenne : " + moyenne + " sur 10");
+			</code></pre>					
+	</main>
+
+	<footer>
+		<div class="container">
+			Projet classeur web par Florian
+		</div>
+	</footer>
+
+</body>
+
+</html>

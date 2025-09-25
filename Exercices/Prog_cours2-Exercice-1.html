@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+	<meta charset="utf-8">
+	<title>Cours 1 - Exercice 2</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Site multi pages">
+
+	<link rel="stylesheet" href="../css/normalize.css">
+	<link rel="stylesheet" href="../css/styles.css">
+	<link rel="icon" href="../img/favicon.ico">
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/vs2015.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+</head>
+
+<body>
+	<header>
+		<div class="container">
+			<li><a href="../index.html"><h1>Classeur Web</h1></a>
+			<nav>
+				<ul>
+					<li><a href="../mathematiques.html">Mathématiques</a></li>
+					<li><a href="../millieu-informatique.html">Millieu informatique</a></li>
+					<li><a href="../interface-web.html">Interface Web</a></li>
+					<li><a href="../introduction-à-la-programmation.html" class="actuel">Introduction à la Programmation</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container">
+		<nav>
+			<ul>
+				<li><a class="navigation" href="../index.html"><em>Accueil</em> ></a></li>
+				<li><a class="navigation" href="../introduction-à-la-programmation.html"><em>Introduction à la Programmation</em> ></a></li>
+				<li><a class="navigation" href="Exercices.html"><em>Exercices</em> ></a></li>
+				<li><a class="navigation" href="#"><em>Cours 2 - Exercice 1</em></a></li>
+			</ul>
+		</nav>
+		<h2>Introduction à la Programmation</h2>
+		<p class="mainText">Calculer l'aire d'un cercle</p>
+			<pre><code class="language-cs">
+				// Exercice 1
+
+				Console.Write("Rayon : ");
+				double rayon = Convert.ToDouble(Console.ReadLine());
+
+				double pi = 3.14;
+
+				double aireCercle = (rayon * rayon) * pi;
+				Console.WriteLine("Aire du cercle : " + aireCercle);
+			</code></pre>					
+	</main>
+
+	<footer>
+		<div class="container">
+			Projet classeur web par Florian
+		</div>
+	</footer>
+
+</body>
+
+</html>
